@@ -1,5 +1,5 @@
 const STANDARD_PRICE_DISCOUNT = 0.38;
-
+<meta name="google-site-verification" content="pmkyyH6i6M1J_HNFblOrE9NoN10xIgVRhB5jxAseLM4" />
 function applyStandardPriceDiscount(price) {
   return Math.ceil((price * (1 - STANDARD_PRICE_DISCOUNT)) / 5) * 5;
 }
